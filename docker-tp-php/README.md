@@ -59,18 +59,12 @@ docker inspect tp-php-web-1 --format "{{.Config.Image}}"
 
 ## Registre (Docker Hub)
 
-Remplacer `VOTRE_UTILISATEUR` par votre identifiant Docker Hub. Utiliser un **jeton d'accès** (Read & Write), saisi uniquement à l'invite de `docker login` — jamais dans Git ni dans les captures.
+Images publiées : [hub.docker.com/r/ivinodev/mon-app-php/tags](https://hub.docker.com/r/ivinodev/mon-app-php/tags)
 
 ```bash
-docker tag mon-app-php:1.0.0 VOTRE_UTILISATEUR/mon-app-php:1.0.0
-docker tag mon-app-php:1.1.0 VOTRE_UTILISATEUR/mon-app-php:1.1.0
-docker login
-docker push VOTRE_UTILISATEUR/mon-app-php:1.0.0
-docker push VOTRE_UTILISATEUR/mon-app-php:1.1.0
-docker logout
+docker pull ivinodev/mon-app-php:1.0.0
+docker pull ivinodev/mon-app-php:1.1.0
 ```
 
 ## Dépôt
-
-<!-- Renseigner l'URL GitHub du dépôt -->
-https://github.com/IvinoDev/devops-3-mariam-kayantao
+https://github.com/IvinoDev/devops-s3-mariam-kayantao
