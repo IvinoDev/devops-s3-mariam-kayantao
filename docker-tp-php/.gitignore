@@ -1,0 +1,5 @@
+.env
+
+# Outils locaux de génération des captures (hors dépôt)
+scripts/
+preuves/LISEZMOI-captures.md
